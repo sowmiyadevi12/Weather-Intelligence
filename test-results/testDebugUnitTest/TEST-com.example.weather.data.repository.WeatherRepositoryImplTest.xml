@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.weather.data.repository.WeatherRepositoryImplTest" tests="7" skipped="0" failures="0" errors="0" timestamp="2026-07-23T20:38:39.694Z" hostname="2024CHNMAC00069.local" time="0.261">
+  <properties/>
+  <testcase name="refreshWeather returns failure on API error" classname="com.example.weather.data.repository.WeatherRepositoryImplTest" time="0.176"/>
+  <testcase name="checkAndCreateAlerts creates alert for strong wind" classname="com.example.weather.data.repository.WeatherRepositoryImplTest" time="0.007"/>
+  <testcase name="refreshWeather returns success with valid response" classname="com.example.weather.data.repository.WeatherRepositoryImplTest" time="0.047"/>
+  <testcase name="saveLocation without setAsDefault does not clear default" classname="com.example.weather.data.repository.WeatherRepositoryImplTest" time="0.015"/>
+  <testcase name="cleanupExpiredCache calls deleteExpiredWeather on dao" classname="com.example.weather.data.repository.WeatherRepositoryImplTest" time="0.005"/>
+  <testcase name="saveLocation with setAsDefault clears existing default then inserts" classname="com.example.weather.data.repository.WeatherRepositoryImplTest" time="0.006"/>
+  <testcase name="checkAndCreateAlerts creates alert for extreme heat" classname="com.example.weather.data.repository.WeatherRepositoryImplTest" time="0.004"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

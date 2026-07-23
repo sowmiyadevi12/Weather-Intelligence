@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.weather.presentation.screen.ForecastScreenHelpersTest" tests="15" skipped="0" failures="0" errors="0" timestamp="2026-07-23T20:38:39.957Z" hostname="2024CHNMAC00069.local" time="0.013">
+  <properties/>
+  <testcase name="isTodayEpoch returns false for tomorrow epoch" classname="com.example.weather.presentation.screen.ForecastScreenHelpersTest" time="0.001"/>
+  <testcase name="isTodayString returns false for yesterday date string" classname="com.example.weather.presentation.screen.ForecastScreenHelpersTest" time="0.001"/>
+  <testcase name="isTodayString returns true for today date string" classname="com.example.weather.presentation.screen.ForecastScreenHelpersTest" time="0.0"/>
+  <testcase name="parsing empty JSON array returns empty list" classname="com.example.weather.presentation.screen.ForecastScreenHelpersTest" time="0.006"/>
+  <testcase name="HourlyForecastItem default chanceOfRain is 0" classname="com.example.weather.presentation.screen.ForecastScreenHelpersTest" time="0.0"/>
+  <testcase name="isTodayEpoch returns false for yesterday epoch" classname="com.example.weather.presentation.screen.ForecastScreenHelpersTest" time="0.001"/>
+  <testcase name="HourlyForecastItem serializes and deserializes correctly" classname="com.example.weather.presentation.screen.ForecastScreenHelpersTest" time="0.002"/>
+  <testcase name="DailyForecastItem default chanceOfRain is 0" classname="com.example.weather.presentation.screen.ForecastScreenHelpersTest" time="0.0"/>
+  <testcase name="parsing null string treated as empty array returns empty list" classname="com.example.weather.presentation.screen.ForecastScreenHelpersTest" time="0.0"/>
+  <testcase name="todayDateLabel returns non-empty formatted date" classname="com.example.weather.presentation.screen.ForecastScreenHelpersTest" time="0.0"/>
+  <testcase name="yesterday date prefix does not match today" classname="com.example.weather.presentation.screen.ForecastScreenHelpersTest" time="0.0"/>
+  <testcase name="isTodayEpoch returns true for current epoch second" classname="com.example.weather.presentation.screen.ForecastScreenHelpersTest" time="0.0"/>
+  <testcase name="parsing malformed JSON returns empty list via runCatching" classname="com.example.weather.presentation.screen.ForecastScreenHelpersTest" time="0.001"/>
+  <testcase name="DailyForecastItem serializes and deserializes correctly" classname="com.example.weather.presentation.screen.ForecastScreenHelpersTest" time="0.0"/>
+  <testcase name="today date prefix matches current date" classname="com.example.weather.presentation.screen.ForecastScreenHelpersTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

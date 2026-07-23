@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.weather.data.repository.AlertSystemTest" tests="27" skipped="0" failures="0" errors="0" timestamp="2026-07-23T20:38:37.412Z" hostname="2024CHNMAC00069.local" time="2.279">
+  <properties/>
+  <testcase name="markAlertAsRead calls updateAlert with isRead = true" classname="com.example.weather.data.repository.AlertSystemTest" time="2.125"/>
+  <testcase name="normal weather conditions produce no alerts" classname="com.example.weather.data.repository.AlertSystemTest" time="0.014"/>
+  <testcase name="alert is not inserted when same type exists within 6 hours" classname="com.example.weather.data.repository.AlertSystemTest" time="0.011"/>
+  <testcase name="wind at exactly 20 m_s does NOT trigger wind alert" classname="com.example.weather.data.repository.AlertSystemTest" time="0.007"/>
+  <testcase name="visibility below 2000m triggers LOW_VISIBILITY alert" classname="com.example.weather.data.repository.AlertSystemTest" time="0.008"/>
+  <testcase name="thunderstorm check is case insensitive" classname="com.example.weather.data.repository.AlertSystemTest" time="0.004"/>
+  <testcase name="thunderstorm condition triggers THUNDERSTORM alert" classname="com.example.weather.data.repository.AlertSystemTest" time="0.005"/>
+  <testcase name="alert timestamp is approximately current time" classname="com.example.weather.data.repository.AlertSystemTest" time="0.006"/>
+  <testcase name="EXTREME_HEAT alert has correct locationKey and severity" classname="com.example.weather.data.repository.AlertSystemTest" time="0.005"/>
+  <testcase name="new alert is unread by default" classname="com.example.weather.data.repository.AlertSystemTest" time="0.005"/>
+  <testcase name="UV at exactly 6 does NOT trigger UV alert" classname="com.example.weather.data.repository.AlertSystemTest" time="0.006"/>
+  <testcase name="LOW_VISIBILITY alert message contains visibility value" classname="com.example.weather.data.repository.AlertSystemTest" time="0.005"/>
+  <testcase name="UV index above 6 triggers HIGH_UV alert with MEDIUM severity" classname="com.example.weather.data.repository.AlertSystemTest" time="0.005"/>
+  <testcase name="humidity above 85 percent triggers HIGH_HUMIDITY alert" classname="com.example.weather.data.repository.AlertSystemTest" time="0.004"/>
+  <testcase name="UV index above 10 triggers HIGH_UV alert with HIGH severity" classname="com.example.weather.data.repository.AlertSystemTest" time="0.006"/>
+  <testcase name="extreme cold below -15C triggers both FREEZING and EXTREME_COLD alerts" classname="com.example.weather.data.repository.AlertSystemTest" time="0.005"/>
+  <testcase name="strong wind above 20 m_s triggers STRONG_WIND alert" classname="com.example.weather.data.repository.AlertSystemTest" time="0.005"/>
+  <testcase name="alert IS inserted when same type has no recent entry" classname="com.example.weather.data.repository.AlertSystemTest" time="0.006"/>
+  <testcase name="temperature at exactly 0C does NOT trigger freezing alert" classname="com.example.weather.data.repository.AlertSystemTest" time="0.005"/>
+  <testcase name="markAlertAsRead preserves all other alert fields" classname="com.example.weather.data.repository.AlertSystemTest" time="0.005"/>
+  <testcase name="temperature at exactly 35C does NOT trigger heat alert" classname="com.example.weather.data.repository.AlertSystemTest" time="0.005"/>
+  <testcase name="visibility at exactly 2000m does NOT trigger visibility alert" classname="com.example.weather.data.repository.AlertSystemTest" time="0.009"/>
+  <testcase name="extreme heat above 35C triggers EXTREME_HEAT alert" classname="com.example.weather.data.repository.AlertSystemTest" time="0.004"/>
+  <testcase name="freezing temperature below 0C triggers FREEZING alert" classname="com.example.weather.data.repository.AlertSystemTest" time="0.003"/>
+  <testcase name="different alert types are checked independently for deduplication" classname="com.example.weather.data.repository.AlertSystemTest" time="0.008"/>
+  <testcase name="humidity at exactly 85 percent does NOT trigger humidity alert" classname="com.example.weather.data.repository.AlertSystemTest" time="0.005"/>
+  <testcase name="storm condition triggers THUNDERSTORM alert" classname="com.example.weather.data.repository.AlertSystemTest" time="0.003"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

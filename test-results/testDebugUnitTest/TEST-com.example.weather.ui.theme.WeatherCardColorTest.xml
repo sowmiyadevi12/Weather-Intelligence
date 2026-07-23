@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.weather.ui.theme.WeatherCardColorTest" tests="36" skipped="0" failures="0" errors="0" timestamp="2026-07-23T20:38:40.297Z" hostname="2024CHNMAC00069.local" time="0.022">
+  <properties/>
+  <testcase name="weatherCardColor returns mist color for Fog" classname="com.example.weather.ui.theme.WeatherCardColorTest" time="0.019"/>
+  <testcase name="weatherIsLightBackground is case insensitive" classname="com.example.weather.ui.theme.WeatherCardColorTest" time="0.0"/>
+  <testcase name="weatherEmoji returns sun for Clear" classname="com.example.weather.ui.theme.WeatherCardColorTest" time="0.0"/>
+  <testcase name="weatherIsLightBackground returns true for Fog" classname="com.example.weather.ui.theme.WeatherCardColorTest" time="0.0"/>
+  <testcase name="weatherCardColor returns mist color for Haze" classname="com.example.weather.ui.theme.WeatherCardColorTest" time="0.0"/>
+  <testcase name="weatherCardColor returns mist color for Mist" classname="com.example.weather.ui.theme.WeatherCardColorTest" time="0.0"/>
+  <testcase name="weatherCardColor is case insensitive" classname="com.example.weather.ui.theme.WeatherCardColorTest" time="0.0"/>
+  <testcase name="weatherCardColor returns rain color for Drizzle" classname="com.example.weather.ui.theme.WeatherCardColorTest" time="0.0"/>
+  <testcase name="weatherCardColor returns snow color for Snow" classname="com.example.weather.ui.theme.WeatherCardColorTest" time="0.0"/>
+  <testcase name="weatherIsLightBackground returns false for Thunderstorm" classname="com.example.weather.ui.theme.WeatherCardColorTest" time="0.0"/>
+  <testcase name="weatherEmoji returns snow for Snow" classname="com.example.weather.ui.theme.WeatherCardColorTest" time="0.0"/>
+  <testcase name="weatherEmoji returns drizzle emoji for Drizzle" classname="com.example.weather.ui.theme.WeatherCardColorTest" time="0.0"/>
+  <testcase name="weatherCardColor returns rain color for shower (case insensitive)" classname="com.example.weather.ui.theme.WeatherCardColorTest" time="0.0"/>
+  <testcase name="weatherCardColor returns cloudy color for Clouds" classname="com.example.weather.ui.theme.WeatherCardColorTest" time="0.0"/>
+  <testcase name="weatherEmoji returns fallback for unknown condition" classname="com.example.weather.ui.theme.WeatherCardColorTest" time="0.0"/>
+  <testcase name="weatherIsLightBackground returns false for Clear" classname="com.example.weather.ui.theme.WeatherCardColorTest" time="0.0"/>
+  <testcase name="weatherCardColor returns default for unknown condition" classname="com.example.weather.ui.theme.WeatherCardColorTest" time="0.0"/>
+  <testcase name="weatherEmoji returns storm for Thunderstorm" classname="com.example.weather.ui.theme.WeatherCardColorTest" time="0.0"/>
+  <testcase name="weatherCardColor returns clear color for Clear" classname="com.example.weather.ui.theme.WeatherCardColorTest" time="0.0"/>
+  <testcase name="weatherCardColor returns clear color for Sunny" classname="com.example.weather.ui.theme.WeatherCardColorTest" time="0.0"/>
+  <testcase name="weatherCardColor returns snow color for Blizzard" classname="com.example.weather.ui.theme.WeatherCardColorTest" time="0.0"/>
+  <testcase name="weatherCardColor returns rain color for Rain" classname="com.example.weather.ui.theme.WeatherCardColorTest" time="0.0"/>
+  <testcase name="weatherGradientColors returns different pairs for different conditions" classname="com.example.weather.ui.theme.WeatherCardColorTest" time="0.0"/>
+  <testcase name="weatherIsLightBackground returns true for Clouds" classname="com.example.weather.ui.theme.WeatherCardColorTest" time="0.0"/>
+  <testcase name="weatherCardColor returns wind color for Windy" classname="com.example.weather.ui.theme.WeatherCardColorTest" time="0.0"/>
+  <testcase name="weatherGradientColors returns a pair of two different colors" classname="com.example.weather.ui.theme.WeatherCardColorTest" time="0.0"/>
+  <testcase name="weatherCardColor returns thunder color for Thunderstorm" classname="com.example.weather.ui.theme.WeatherCardColorTest" time="0.0"/>
+  <testcase name="weatherIsLightBackground returns false for Rain" classname="com.example.weather.ui.theme.WeatherCardColorTest" time="0.0"/>
+  <testcase name="weatherIsLightBackground returns true for Mist" classname="com.example.weather.ui.theme.WeatherCardColorTest" time="0.0"/>
+  <testcase name="weatherIsLightBackground returns true for Snow" classname="com.example.weather.ui.theme.WeatherCardColorTest" time="0.0"/>
+  <testcase name="weatherIsLightBackground returns true for Wind" classname="com.example.weather.ui.theme.WeatherCardColorTest" time="0.0"/>
+  <testcase name="weatherEmoji returns rain for Rain" classname="com.example.weather.ui.theme.WeatherCardColorTest" time="0.0"/>
+  <testcase name="weatherGradientColors rain top is darker than bottom" classname="com.example.weather.ui.theme.WeatherCardColorTest" time="0.001"/>
+  <testcase name="weatherEmoji returns fog for Fog" classname="com.example.weather.ui.theme.WeatherCardColorTest" time="0.0"/>
+  <testcase name="weatherGradientColors returns consistent results for same condition" classname="com.example.weather.ui.theme.WeatherCardColorTest" time="0.0"/>
+  <testcase name="weatherEmoji is case insensitive" classname="com.example.weather.ui.theme.WeatherCardColorTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

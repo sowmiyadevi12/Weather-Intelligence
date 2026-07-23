@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.weather.presentation.viewmodel.AlertViewModelTest" tests="10" skipped="0" failures="0" errors="0" timestamp="2026-07-23T20:38:39.973Z" hostname="2024CHNMAC00069.local" time="0.211">
+  <properties/>
+  <testcase name="alerts list preserves order from repository (newest first)" classname="com.example.weather.presentation.viewmodel.AlertViewModelTest" time="0.174"/>
+  <testcase name="loadAlertsForLocation passes correct locationKey to repository" classname="com.example.weather.presentation.viewmodel.AlertViewModelTest" time="0.008"/>
+  <testcase name="loadAlertsForLocation populates alerts from repository" classname="com.example.weather.presentation.viewmodel.AlertViewModelTest" time="0.004"/>
+  <testcase name="markAlertAsRead passes exact alert object to repository" classname="com.example.weather.presentation.viewmodel.AlertViewModelTest" time="0.004"/>
+  <testcase name="loadAlertsForLocation calculates unread count correctly" classname="com.example.weather.presentation.viewmodel.AlertViewModelTest" time="0.003"/>
+  <testcase name="markAlertAsRead calls repository markAlertAsRead" classname="com.example.weather.presentation.viewmodel.AlertViewModelTest" time="0.003"/>
+  <testcase name="initial state has empty alerts and zero unread count" classname="com.example.weather.presentation.viewmodel.AlertViewModelTest" time="0.0"/>
+  <testcase name="loadAlertsForLocation with all read alerts sets unreadCount to zero" classname="com.example.weather.presentation.viewmodel.AlertViewModelTest" time="0.002"/>
+  <testcase name="unreadCount updates when new alerts flow is emitted" classname="com.example.weather.presentation.viewmodel.AlertViewModelTest" time="0.007"/>
+  <testcase name="loadAlertsForLocation with empty list sets empty state" classname="com.example.weather.presentation.viewmodel.AlertViewModelTest" time="0.006"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

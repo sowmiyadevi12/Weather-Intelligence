@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+<meta http-equiv="x-ua-compatible" content="IE=edge"/>
+<title>Test results - com.example.weather.data.repository.AlertSystemTest</title>
+<link href="../css/base-style.css" rel="stylesheet" type="text/css"/>
+<link href="../css/style.css" rel="stylesheet" type="text/css"/>
+<script src="../js/report.js" type="text/javascript"></script>
+</head>
+<body>
+<div id="content">
+<div class="breadcrumbs">
+<a class="breadcrumb" href="../index.html">all</a> &gt; 
+<span class="breadcrumb">com.example.weather.data.repository.AlertSystemTest</span>
+</div>
+<div class="tab-container">
+<ul class="tabLinks">
+<li>
+<a class="successGroup" href="#">Gradle Test Run :app:testDebugUnitTest</a>
+</li>
+</ul>
+<div class="tab">
+<h2>Gradle Test Run :app:testDebugUnitTest</h2>
+<h1>AlertSystemTest</h1>
+<div class="tab-container">
+<ul class="tabLinks">
+<li>
+<a class="" href="#">summary</a>
+</li>
+</ul>
+<div class="tab">
+<h2>summary</h2>
+<div>
+<div class="summary">
+<table>
+<tr>
+<td>
+<div class="summaryGroup">
+<table>
+<tr>
+<td>
+<div class="infoBox">
+<div class="counter">27</div>
+<p>tests</p>
+</div>
+</td>
+<td>
+<div class="infoBox">
+<div class="counter">0</div>
+<p>failures</p>
+</div>
+</td>
+<td>
+<div class="infoBox">
+<div class="counter">0</div>
+<p>skipped</p>
+</div>
+</td>
+<td>
+<div class="infoBox duration">
+<div class="counter">2.280s</div>
+<p>duration</p>
+</div>
+</td>
+</tr>
+</table>
+</div>
+</td>
+<td>
+<div class="infoBox success successRate">
+<div class="percent">100%</div>
+<p>successful</p>
+</div>
+</td>
+</tr>
+</table>
+</div>
+<table class="test-results">
+<thead>
+<tr>
+<th>Child</th>
+<th hidden="">Name</th>
+<th>Tests</th>
+<th>Failures</th>
+<th>Skipped</th>
+<th>Duration</th>
+<th>Success rate</th>
+</tr>
+</thead>
+<tr>
+<td class="success">alert IS inserted when same type has no recent entry</td>
+<td class="path" hidden="">alert IS inserted when same type has no recent entry</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0.006s</td>
+<td class="success">100%</td>
+</tr>
+<tr>
+<td class="success">alert is not inserted when same type exists within 6 hours</td>
+<td class="path" hidden="">alert is not inserted when same type exists within 6 hours</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0.011s</td>
+<td class="success">100%</td>
+</tr>
+<tr>
+<td class="success">alert timestamp is approximately current time</td>
+<td class="path" hidden="">alert timestamp is approximately current time</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0.006s</td>
+<td class="success">100%</td>
+</tr>
+<tr>
+<td class="success">different alert types are checked independently for deduplication</td>
+<td class="path" hidden="">different alert types are checked independently for deduplication</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0.008s</td>
+<td class="success">100%</td>
+</tr>
+<tr>
+<td class="success">extreme cold below -15C triggers both FREEZING and EXTREME_COLD alerts</td>
+<td class="path" hidden="">extreme cold below -15C triggers both FREEZING and EXTREME_COLD alerts</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0.005s</td>
+<td class="success">100%</td>
+</tr>
+<tr>
+<td class="success">extreme heat above 35C triggers EXTREME_HEAT alert</td>
+<td class="path" hidden="">extreme heat above 35C triggers EXTREME_HEAT alert</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0.004s</td>
+<td class="success">100%</td>
+</tr>
+<tr>
+<td class="success">EXTREME_HEAT alert has correct locationKey and severity</td>
+<td class="path" hidden="">EXTREME_HEAT alert has correct locationKey and severity</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0.005s</td>
+<td class="success">100%</td>
+</tr>
+<tr>
+<td class="success">freezing temperature below 0C triggers FREEZING alert</td>
+<td class="path" hidden="">freezing temperature below 0C triggers FREEZING alert</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0.003s</td>
+<td class="success">100%</td>
+</tr>
+<tr>
+<td class="success">humidity above 85 percent triggers HIGH_HUMIDITY alert</td>
+<td class="path" hidden="">humidity above 85 percent triggers HIGH_HUMIDITY alert</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0.004s</td>
+<td class="success">100%</td>
+</tr>
+<tr>
+<td class="success">humidity at exactly 85 percent does NOT trigger humidity alert</td>
+<td class="path" hidden="">humidity at exactly 85 percent does NOT trigger humidity alert</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0.005s</td>
+<td class="success">100%</td>
+</tr>
+<tr>
+<td class="success">LOW_VISIBILITY alert message contains visibility value</td>
+<td class="path" hidden="">LOW_VISIBILITY alert message contains visibility value</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0.005s</td>
+<td class="success">100%</td>
+</tr>
+<tr>
+<td class="success">markAlertAsRead calls updateAlert with isRead = true</td>
+<td class="path" hidden="">markAlertAsRead calls updateAlert with isRead = true</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>2.125s</td>
+<td class="success">100%</td>
+</tr>
+<tr>
+<td class="success">markAlertAsRead preserves all other alert fields</td>
+<td class="path" hidden="">markAlertAsRead preserves all other alert fields</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0.005s</td>
+<td class="success">100%</td>
+</tr>
+<tr>
+<td class="success">new alert is unread by default</td>
+<td class="path" hidden="">new alert is unread by default</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0.005s</td>
+<td class="success">100%</td>
+</tr>
+<tr>
+<td class="success">normal weather conditions produce no alerts</td>
+<td class="path" hidden="">normal weather conditions produce no alerts</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0.014s</td>
+<td class="success">100%</td>
+</tr>
+<tr>
+<td class="success">storm condition triggers THUNDERSTORM alert</td>
+<td class="path" hidden="">storm condition triggers THUNDERSTORM alert</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0.003s</td>
+<td class="success">100%</td>
+</tr>
+<tr>
+<td class="success">strong wind above 20 m_s triggers STRONG_WIND alert</td>
+<td class="path" hidden="">strong wind above 20 m_s triggers STRONG_WIND alert</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0.005s</td>
+<td class="success">100%</td>
+</tr>
+<tr>
+<td class="success">temperature at exactly 0C does NOT trigger freezing alert</td>
+<td class="path" hidden="">temperature at exactly 0C does NOT trigger freezing alert</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0.005s</td>
+<td class="success">100%</td>
+</tr>
+<tr>
+<td class="success">temperature at exactly 35C does NOT trigger heat alert</td>
+<td class="path" hidden="">temperature at exactly 35C does NOT trigger heat alert</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0.005s</td>
+<td class="success">100%</td>
+</tr>
+<tr>
+<td class="success">thunderstorm check is case insensitive</td>
+<td class="path" hidden="">thunderstorm check is case insensitive</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0.004s</td>
+<td class="success">100%</td>
+</tr>
+<tr>
+<td class="success">thunderstorm condition triggers THUNDERSTORM alert</td>
+<td class="path" hidden="">thunderstorm condition triggers THUNDERSTORM alert</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0.005s</td>
+<td class="success">100%</td>
+</tr>
+<tr>
+<td class="success">UV at exactly 6 does NOT trigger UV alert</td>
+<td class="path" hidden="">UV at exactly 6 does NOT trigger UV alert</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0.006s</td>
+<td class="success">100%</td>
+</tr>
+<tr>
+<td class="success">UV index above 10 triggers HIGH_UV alert with HIGH severity</td>
+<td class="path" hidden="">UV index above 10 triggers HIGH_UV alert with HIGH severity</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0.006s</td>
+<td class="success">100%</td>
+</tr>
+<tr>
+<td class="success">UV index above 6 triggers HIGH_UV alert with MEDIUM severity</td>
+<td class="path" hidden="">UV index above 6 triggers HIGH_UV alert with MEDIUM severity</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0.005s</td>
+<td class="success">100%</td>
+</tr>
+<tr>
+<td class="success">visibility at exactly 2000m does NOT trigger visibility alert</td>
+<td class="path" hidden="">visibility at exactly 2000m does NOT trigger visibility alert</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0.009s</td>
+<td class="success">100%</td>
+</tr>
+<tr>
+<td class="success">visibility below 2000m triggers LOW_VISIBILITY alert</td>
+<td class="path" hidden="">visibility below 2000m triggers LOW_VISIBILITY alert</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0.008s</td>
+<td class="success">100%</td>
+</tr>
+<tr>
+<td class="success">wind at exactly 20 m_s does NOT trigger wind alert</td>
+<td class="path" hidden="">wind at exactly 20 m_s does NOT trigger wind alert</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0.007s</td>
+<td class="success">100%</td>
+</tr>
+</table>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div id="footer">
+<p>
+<div>
+<label class="hidden" id="label-for-line-wrapping-toggle" for="line-wrapping-toggle">Wrap lines
+<input id="line-wrapping-toggle" type="checkbox" autocomplete="off"/>
+</label>
+</div>Generated by 
+<a href="https://www.gradle.org">Gradle 9.3.1</a> at 24-Jul-2026, 2:08:40 am</p>
+</div>
+</div>
+</body>
+</html>

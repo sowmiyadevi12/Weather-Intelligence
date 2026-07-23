@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.weather.presentation.viewmodel.WeatherViewModelExtendedTest" tests="8" skipped="0" failures="0" errors="0" timestamp="2026-07-23T20:38:40.189Z" hostname="2024CHNMAC00069.local" time="0.09">
+  <properties/>
+  <testcase name="loadWeather with fresh cache does not set isOfflineCached" classname="com.example.weather.presentation.viewmodel.WeatherViewModelExtendedTest" time="0.018"/>
+  <testcase name="refreshWeather clears loading after result" classname="com.example.weather.presentation.viewmodel.WeatherViewModelExtendedTest" time="0.04"/>
+  <testcase name="loadWeather non-offline error sets error message not isOfflineNoCache" classname="com.example.weather.presentation.viewmodel.WeatherViewModelExtendedTest" time="0.007"/>
+  <testcase name="loadWeather with stale cache sets isOfflineCached" classname="com.example.weather.presentation.viewmodel.WeatherViewModelExtendedTest" time="0.006"/>
+  <testcase name="refreshWeather failure sets error and clears loading" classname="com.example.weather.presentation.viewmodel.WeatherViewModelExtendedTest" time="0.004"/>
+  <testcase name="refreshWeather success updates weather and clears loading" classname="com.example.weather.presentation.viewmodel.WeatherViewModelExtendedTest" time="0.002"/>
+  <testcase name="clearError resets error to null" classname="com.example.weather.presentation.viewmodel.WeatherViewModelExtendedTest" time="0.006"/>
+  <testcase name="loadWeather with offline error sets isOfflineNoCache when no weather loaded" classname="com.example.weather.presentation.viewmodel.WeatherViewModelExtendedTest" time="0.007"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

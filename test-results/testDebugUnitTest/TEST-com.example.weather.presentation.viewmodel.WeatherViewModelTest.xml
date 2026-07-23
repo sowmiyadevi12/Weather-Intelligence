@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.weather.presentation.viewmodel.WeatherViewModelTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-07-23T20:38:40.280Z" hostname="2024CHNMAC00069.local" time="0.015">
+  <properties/>
+  <testcase name="clearError clears the error state" classname="com.example.weather.presentation.viewmodel.WeatherViewModelTest" time="0.005"/>
+  <testcase name="loadWeather updates state with error" classname="com.example.weather.presentation.viewmodel.WeatherViewModelTest" time="0.005"/>
+  <testcase name="loadWeather updates state with success" classname="com.example.weather.presentation.viewmodel.WeatherViewModelTest" time="0.005"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
